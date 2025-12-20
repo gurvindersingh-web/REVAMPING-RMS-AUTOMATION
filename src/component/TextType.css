@@ -1,0 +1,22 @@
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+  font-size: 6rem;
+  font-weight: 700;
+  position: fixed;
+  top: 12vh;
+  left: 6vh;
+  z-index: 10;
+  color: #bcb9b9;
+}
+
+.text-type__cursor {
+  margin-left: 0.25rem;
+  display: inline-block;
+  opacity: 1;
+  color: #6d00ff;
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}

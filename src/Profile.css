@@ -1,0 +1,13 @@
+.profile-container {
+
+    /* Padding to account for fixed navbar */
+    text-align: center;
+    background: transparent;
+    z-index: 20;
+    position: relative;
+}
+
+.profile-details {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+}

@@ -1,0 +1,88 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.hero-description {
+  position: fixed;
+  top: 30vh;
+  /* Positioned below the TextType component */
+  left: 6vh;
+  z-index: 10;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.5rem;
+  /* Smaller than the main text but readable */
+  font-weight: 400;
+  max-width: 40vw;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.shiny-button {
+  position: fixed;
+  top: 55vh;
+  /* Below the description */
+  left: 6vh;
+  /* Aligned with text */
+  z-index: 10;
+  padding: 25px 130px;
+  border-radius: 50px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  color: #1a1a1a;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.shiny-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px #6d00ff, 0 0 40px #6d00ff, 0 0 10px #6d00ff inset;
+  color: #6d00ff;
+  background: #fff;
+}

@@ -1,0 +1,163 @@
+/* Keyframes for animations */
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: transparent;
+  /* Fully transparent */
+  backdrop-filter: none;
+  z-index: 1000;
+  border-bottom: none;
+  /* Theme color border with low opacity */
+  animation: slideDown 0.8s ease-out forwards;
+}
+
+/* Fullscreen variant: center content and take full viewport */
+.navbar.fullscreen {
+  height: 100vh;
+  border-bottom: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.navbar.fullscreen .navbar-left {
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.navbar-logo h2 {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: hsla(264, 78%, 56%, 0.857);
+  /* Theme color */
+  text-shadow: 0 0 10px rgba(146, 105, 255, 0.4);
+  letter-spacing: 1px;
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar.fullscreen .navbar-menu {
+  gap: 1.25rem;
+}
+
+.navbar-menu li {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-menu li:hover {
+  color: #9269ff;
+  /* Theme color */
+  transform: translateY(-2px);
+  text-shadow: 0 0 8px rgba(146, 105, 255, 0.5);
+}
+
+.navbar-menu li::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #9269ff;
+  transition: width 0.3s ease;
+}
+
+.navbar-menu li:hover::after {
+  width: 100%;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar.fullscreen .navbar-right {
+  gap: 1rem;
+}
+
+.navbar-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.navbar-icon:hover {
+  color: #fff;
+  background-color: #9269ff;
+  /* Theme color bg on hover */
+  box-shadow: 0 0 15px rgba(146, 105, 255, 0.6);
+  transform: translateY(-2px) scale(1.05);
+}
+
+.profile-icon {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.profile-icon:hover {
+  border-color: #9269ff;
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .navbar {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,27 @@
+.shiny-text {
+  color: hwb(0 98% 2% / 0.625); /* Adjust this color to change intensity/style */
+  background: linear-gradient(
+    100deg,
+    rgb(255, 255, 255) 70%,
+    #6400dd 100%,
+    #ff8cff 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  display: inline-block;
+  animation: shine 5s linear infinite;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: -100%;
+  }
+}
+
+.shiny-text.disabled {
+  animation: none;
+}
