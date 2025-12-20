@@ -105,95 +105,92 @@ Copy code
 1. Clone the repository:
 ```bash
 git clone https://github.com/gurvindersingh-web/REVAMPING-RMS-AUTOMATION.git
-Navigate to the project directory:
-
-bash
-Copy code
+```
+```
 cd REVAMPING-RMS-AUTOMATION
 Install dependencies:
+```
 
-bash
-Copy code
+```
 npm install
 Start the development server:
-
-bash
-Copy code
+```
+```
 npm run dev
 Open in browser:
-
-arduino
+```
+```
 Copy code
 http://localhost:5173
+```
 
-###📈 Impact
-Reduced manual query handling and follow-ups
+## 📈 Impact
 
-Improved response time and transparency
+- Reduced manual query handling and follow-ups  
+- Improved response time and transparency  
+- Centralized student–institution communication  
+- Scalable foundation for future backend integration  
 
-Centralized student–institution communication
+---
 
-Scalable foundation for future backend integration
+## 📚 What I Learned
 
-📚 What I Learned
 Through this project, I gained hands-on experience in:
 
-Building modern frontend applications using React and Vite
+- Building modern frontend applications using React and Vite  
+- Component-based UI development  
+- Designing automated workflows  
+- Structuring scalable and maintainable code  
+- Git and GitHub version control  
+- Translating real-world requirements into technical solutions  
 
-Component-based UI development
+---
 
-Designing automated workflows
+## ⚠️ Limitations
 
-Structuring scalable and maintainable code
+- Backend integration not included in this repository  
+- Authentication and authorization handled externally  
+- Limited analytics and reporting features  
+- Notification system can be enhanced  
 
-Git and GitHub version control
+---
 
-Translating real-world requirements into technical solutions
+## 🔮 Future Enhancements
 
-⚠️ Limitations
-Backend integration not included in this repository
+- Backend API integration  
+- Authentication and role-based access control  
+- Admin dashboard for query management  
+- Email and in-app notifications  
+- Improved UI/UX and mobile responsiveness  
+- AI-based query categorization  
 
-Authentication and authorization handled externally
+---
 
-Limited analytics and reporting features
+## 🙏 Acknowledgement
 
-Notification system can be enhanced
-
-🔮 Future Enhancements
-Backend API integration
-
-Authentication and role-based access control
-
-Admin dashboard for query management
-
-Email and in-app notifications
-
-Improved UI/UX and mobile responsiveness
-
-AI-based query categorization
-
-🙏 Acknowledgement
 I would like to express my gratitude to:
 
-Mentors and instructors for guidance
+- Mentors and instructors for guidance  
+- Online documentation and open-source communities  
+- Everyone who supported and reviewed this project  
 
-Online documentation and open-source communities
+---
 
-Everyone who supported and reviewed this project
+## 📜 License
 
-📜 License
-This project is licensed under the License.
+This project is licensed under the **License**.
 
 You are free to:
-
-Use
-
-Modify
-
-Distribute
+- Use  
+- Modify  
+- Distribute  
 
 with proper attribution.
 
-👤 Author
-Gurvinder Singh
+---
+
+## 👤 Author
+
+**Gurvinder Singh**  
 GitHub: https://github.com/gurvindersingh-web
+
