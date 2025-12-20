@@ -124,9 +124,9 @@ Open in browser:
 
 arduino
 Copy code
-http://localhost:5173'''
----
-📈 Impact
+http://localhost:5173
+
+###📈 Impact
 Reduced manual query handling and follow-ups
 
 Improved response time and transparency
