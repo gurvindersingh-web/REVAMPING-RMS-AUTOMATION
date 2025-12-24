@@ -1,5 +1,6 @@
 import './App.css'
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import Navbar from './component/Navbar'
 import SplineScene from './component/SplineScene'
 import Particles from './component/Particles'
@@ -16,6 +17,7 @@ function App() {
     <Router>
       <div className='app'>
         <Navbar />
+        <SpeedInsights />
         <Routes>
           <Route path="/" element={
             <>
